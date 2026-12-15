@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>arena-mugen-3d</title>
+    <style>
+      body { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #0f1115; color: #e6edf3; margin: 2rem; }
+      pre { background: #161b22; padding: 1rem; border-radius: 6px; border: 1px solid #30363d; }
+    </style>
+  </head>
+  <body>
+    <h1>arena-mugen-3d — Rust Engine Shell</h1>
+    <p>Tauri v2 desktop host connected to the proprietary Rust workspace.</p>
+    <pre id="health">Waiting for engine_health IPC...</pre>
+    <script>
+      if (window.__TAURI__?.core?.invoke) {
+        window.__TAURI__.core.invoke("engine_health").then((h) => {
+          document.getElementById("health").textContent = JSON.stringify(h, null, 2);
+        });
+      }
+    </script>
+  </body>
+</html>

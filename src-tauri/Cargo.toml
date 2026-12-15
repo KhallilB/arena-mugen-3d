@@ -1,0 +1,20 @@
+[package]
+name = "arena-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Tauri v2 desktop shell for arena-mugen-3d"
+
+[lib]
+name = "arena_mugen_3d_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde.workspace = true
+serde_json.workspace = true
+agent = { path = "../crates/agent" }
+telemetry.workspace = true

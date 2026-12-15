@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arena": {
+      "command": "arena",
+      "args": ["mcp"]
+    }
+  }
+}

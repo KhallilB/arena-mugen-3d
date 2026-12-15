@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agentplugins.org/schemas/plugin-1.0.0.json",
+  "name": "arena-mugen-3d",
+  "version": "0.1.0",
+  "description": "Generate, validate, render, and balance-test code-as-graphics 3D fighters for arena-mugen-3d using frontier or local coding agents.",
+  "license": "MIT",
+  "skills": [
+    "skills/fighter-forge"
+  ],
+  "mcp": "mcp.json"
+}
