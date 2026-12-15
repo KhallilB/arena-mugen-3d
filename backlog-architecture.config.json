@@ -1,0 +1,37 @@
+{
+  "paths": {
+    "tasks": "backlog/tasks",
+    "docs": "backlog/docs",
+    "index": "backlog/docs/traceability.md",
+    "graph": ".infigraph/backlog-spine.json"
+  },
+  "areas": [
+    "sim",
+    "rig",
+    "render",
+    "agent",
+    "world",
+    "telemetry"
+  ],
+  "verticals": [
+    "create",
+    "battle",
+    "world",
+    "verify",
+    "ops"
+  ],
+  "internalVerticals": [
+    "ops"
+  ],
+  "axes": {
+    "release": {
+      "shape": "^v\\d+(\\.\\d+)?$",
+      "beingCut": "v1",
+      "cutNext": "v1.1"
+    }
+  },
+  "index": {
+    "generator": "scripts/traceability.mjs",
+    "command": "node ./scripts/traceability.mjs"
+  }
+}

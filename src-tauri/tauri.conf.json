@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "arena-mugen-3d",
+  "version": "0.1.0",
+  "identifier": "com.khallil.arenamugen3d",
+  "build": {
+    "frontendDist": "../desktop"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "arena-mugen-3d — Engine Shell",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 960,
+        "minHeight": 640,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.png"
+    ]
+  }
+}
